@@ -1,16 +1,40 @@
 {
-  "name": "botttwa",
+  "name": "bot-whatsapp-roblox",
   "version": "1.0.0",
-  "description": "Bot WA ",
-  "main": "botwa.js",
+  "description": "Bot WhatsApp untuk welcome message, goodbye message, dan anti-link dengan fitur khusus Roblox Private Server",
+  "main": "bot.js",
   "scripts": {
-    "start": "node botwa.js"
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "ClavnnX",
-  "license": "ISC",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "roblox",
+    "welcome",
+    "antilink",
+    "private-server"
+  ],
+  "author": "aninespku",
+  "license": "MIT",
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.2",
-    "qrcode-terminal": "^0.12.0",
-    "pino": "^8.19.0"
-  }
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aninespku/ClavnnX.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aninespku/ClavnnX/issues"
+  },
+  "homepage": "https://github.com/aninespku/ClavnnX#readme"
 }
